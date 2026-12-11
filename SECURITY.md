@@ -31,7 +31,9 @@ Render visitor input as text or escape it before inserting it into HTML. Run the
 Repository workflows use reviewed action releases pinned to full commit SHAs,
 read-only repository permissions for checks, and explicit job timeouts. Checkout
 does not persist credentials. Dependabot proposes weekly action updates; review
-them before merging. Deployment permissions are granted only where needed.
+them before merging. Deployment permissions are granted only where needed. CodeQL security analysis
+has a separate job with permission to upload security results; it scans Actions,
+JavaScript, and Python where present on pull requests, main, and a weekly schedule.
 
 The Static site and input safety job runs the existing repository checks on pull requests and pushes to main.
 
